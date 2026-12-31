@@ -1,0 +1,26 @@
+[Unit]
+Description=SENTRA LAB Nginx log collector (%i)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Instance: VM-T01 atau VM-T02. Env file berisi token agen dan URL ingest HTTPS.
+Environment=AGENT_ID=%i
+EnvironmentFile=/etc/sentra-collector/%i.env
+ExecStart=/usr/bin/python3 /opt/sentra-lab/collector/collector.py
+Restart=always
+RestartSec=5
+
+# Collector hanya butuh membaca log Nginx (grup adm) dan menulis checkpoint.
+User=sentra-collector
+SupplementaryGroups=adm
+StateDirectory=sentra-collector/%i
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/sentra-collector
+
+[Install]
+WantedBy=multi-user.target

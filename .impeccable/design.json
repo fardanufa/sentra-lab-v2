@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T02:55:00Z",
+  "title": "Design System: SENTRA LAB",
+  "extensions": {
+    "colorMeta": {
+      "brand-primary": {
+        "role": "primary",
+        "displayName": "Observatory Indigo",
+        "canonical": "#5b4bd5",
+        "tonalRamp": [
+          "#191538",
+          "#2a2250",
+          "#3b3982",
+          "#483ca8",
+          "#5b4bd5",
+          "#7c6ef0",
+          "#a78bfa",
+          "#f2f0ff"
+        ]
+      },
+      "risk-critical": {
+        "role": "semantic",
+        "displayName": "Critical Crimson",
+        "canonical": "#b93838",
+        "tonalRamp": [
+          "#450a0a",
+          "#7f1d1d",
+          "#992929",
+          "#b93838",
+          "#dc2626",
+          "#ef4444",
+          "#fca5a5",
+          "#fef1f1"
+        ]
+      },
+      "risk-high": {
+        "role": "semantic",
+        "displayName": "High Amber",
+        "canonical": "#9a520b",
+        "tonalRamp": [
+          "#451a03",
+          "#78350f",
+          "#824408",
+          "#9a520b",
+          "#b45309",
+          "#d97706",
+          "#fcd34d",
+          "#fef6ea"
+        ]
+      },
+      "risk-medium": {
+        "role": "semantic",
+        "displayName": "Medium Cobalt",
+        "canonical": "#2558a5",
+        "tonalRamp": [
+          "#172554",
+          "#1e3a8a",
+          "#1e4687",
+          "#2558a5",
+          "#1d4ed8",
+          "#3b82f6",
+          "#93c5fd",
+          "#eff4fc"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Login headline and HeroBanner greeting."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles inside PageHeader."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and table section headers."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Table cells, descriptions, and form inputs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Badges, status pills, and column headers."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Code streams, event IDs, and formulas."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-light",
+        "value": "0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 20px -12px rgba(15, 23, 42, 0.08)",
+        "purpose": "Standard elevated card in light mode."
+      },
+      {
+        "name": "card-hover-light",
+        "value": "0 2px 6px rgba(15, 23, 42, 0.05), 0 12px 26px -12px rgba(15, 23, 42, 0.12)",
+        "purpose": "Interactive card hover state in light mode."
+      },
+      {
+        "name": "card-dark",
+        "value": "0 2px 6px rgba(0, 0, 0, 0.45), 0 12px 28px -14px rgba(0, 0, 0, 0.72)",
+        "purpose": "Standard elevated card in dark mode."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-enter",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Decelerated entrance for cards and bars."
+      },
+      {
+        "name": "duration-enter",
+        "value": "420ms",
+        "purpose": "Standard panel arrival."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action trigger with solid WCAG AA indigo surface.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Kelola Aset</button>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; height:40px; padding:0 16px; border-radius:8px; border:1px solid #5b4bd5; background:#5b4bd5; color:#fff; font-size:13px; font-weight:500; cursor:pointer; } .ds-btn-primary:hover { background:#5848d6; } .ds-btn-primary:focus-visible { outline:2px solid #a78bfa; outline-offset:2px; }"
+    },
+    {
+      "name": "Solid Badge",
+      "kind": "chip",
+      "refersTo": "badge-solid",
+      "description": "High-contrast status and origin pill.",
+      "html": "<span class=\"ds-badge\">Simulasi Lab</span>",
+      "css": ".ds-badge { display:inline-flex; align-items:center; gap:6px; border-radius:9999px; padding:4px 10px; background:#a15508; color:#fff; font-size:12px; font-weight:600; line-height:1; }"
+    },
+    {
+      "name": "Surface Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Primary bordered card container.",
+      "html": "<section class=\"ds-card\"><h3>Ringkasan</h3><p>Data laboratorium terisolasi.</p></section>",
+      "css": ".ds-card { background:#fff; border:1px solid #e2e7f0; border-radius:16px; padding:24px; color:#151f30; box-shadow:0 1px 2px rgba(15,23,42,0.04),0 6px 20px -12px rgba(15,23,42,0.08); }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Standard labeled form field input.",
+      "html": "<input class=\"ds-input\" type=\"text\" placeholder=\"lab.test\" aria-label=\"Hostname\" />",
+      "css": ".ds-input { height:40px; width:100%; border-radius:8px; border:1px solid #cbd5e1; background:#fff; padding:0 14px; font-size:14px; color:#151f30; } .ds-input:focus { outline:2px solid rgba(91,75,213,0.3); border-color:#5b4bd5; }"
+    },
+    {
+      "name": "Sidebar Nav Link",
+      "kind": "nav",
+      "refersTo": "badge-solid",
+      "description": "Active navigation item using border + tint without side-tab stripe.",
+      "html": "<a class=\"ds-nav-active\" href=\"#\">Dashboard</a>",
+      "css": ".ds-nav-active { display:flex; align-items:center; gap:12px; height:36px; padding:0 12px; border-radius:9px; border:1px solid rgba(107,92,231,0.3); background:#f2f0ff; color:#5848d6; font-size:13px; font-weight:600; text-decoration:none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Isolated Security Observatory",
+    "overview": "SENTRA LAB is an operational cybersecurity dashboard for monitoring digital assets, HTTP logs, vulnerabilities, and calculated risk scores inside an isolated laboratory. The visual language balances precision and restraint in light mode with a focused obsidian-violet observatory theme in dark mode.\n\nEvery surface separates data provenance (OBSERVED_LAB, SYNTHETIC, DERIVED_LAB) from presentation, avoids fabricated telemetry, and preserves WCAG AA contrast across light and dark themes.",
+    "keyCharacteristics": [
+      "Clean geometric sans (Plus Jakarta Sans) paired with tabular numerals on every KPI, latency, timestamp, and risk score.",
+      "True monospace fallback stack (--font-mono) reserved for code streams, event identifiers, and formulas.",
+      "Semantic indigo-violet primary ramp (--color-brand-*) with four solid WCAG AA summary-card tones (--stat-indigo-* through --stat-navy-*).",
+      "Calm tinted rows rather than heavy left-side accent bars for status and severity tables.",
+      "Reduced-motion support that stops continuous/spatial animation while keeping subtle focus and hover feedback cues."
+    ],
+    "rules": [
+      {
+        "name": "The Truthful Origin Rule",
+        "body": "Never display OBSERVED_LAB on mock datasets or synthesize placeholder sparkline series when real telemetry is absent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Full-Surface Tint Rule",
+        "body": "Distinguish severity rows with subtle full-row tints (--row-*-bg) and solid score pills rather than thick one-sided accent bars.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use semantic CSS variables (--badge-*, --origin-*, --stat-*, --row-*, --chart-*) instead of raw hex literals.",
+      "Do apply tabular-nums to all numeric KPIs, risk scores, latencies, counts, and timestamps.",
+      "Do keep interactive icon buttons at least 36x36px (h-9 w-9) and label them with aria-label.",
+      "Do wrap wide tables in overflow-x-auto containers and provide keyboard-operable button triggers for row actions.",
+      "Do label mock data honestly with DATA_ORIGINS.SYNTHETIC."
+    ],
+    "donts": [
+      "Don't pass raw hex strings for status/risk tones outside frontend/src/styles/index.css.",
+      "Don't add border-l-4 or vertical w-[3px] accent stripes inside rounded cards, rows, or nav links.",
+      "Don't ship fallback fake sparkline arrays when real series data is missing.",
+      "Don't use teal-* tokens for new code; prefer the canonical brand-* aliases.",
+      "Don't use a wildcard transition-duration: 0.01ms !important rule under prefers-reduced-motion."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "aa1efddec1b9f626f1e1dfce248dd3fc667e755bd96e9576af9053a9857af71d"
+  }
+}

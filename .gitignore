@@ -1,0 +1,40 @@
+# Secrets & credentials (JANGAN pernah di-commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+certs/
+secrets/
+backups/
+*.sql.gz
+*.dump
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+frontend/dist/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# File VM / lokal
+*.vdi
+*.vbox
+*.vbox-prev
